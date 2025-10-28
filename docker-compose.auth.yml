@@ -1,0 +1,26 @@
+version: '3.9'
+services:
+  mongo:
+    image: mongo:7
+    container_name: auth-mongo
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: root
+      MONGO_INITDB_ROOT_PASSWORD: rootpwd
+    ports:
+      - 27017:27017
+    volumes:
+      - mongo_data:/data/db
+
+  auth-server:
+    build:
+      context: .
+    image: auth-server-sart:latest
+    environment:
+      - SPRING_PROFILES_ACTIVE=dev
+    ports:
+      - 9000:9000
+    depends_on:
+      - mongo
+
+volumes:
+  mongo_data:

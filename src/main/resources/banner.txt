@@ -1,0 +1,11 @@
+${AnsiColor.BRIGHT_GREEN}
+     \            |    |         ___|
+    _ \    |   |  __|  __ \    \___ \    _ \   __| \ \   /  _ \   __|
+   ___ \   |   |  |    | | |         |   __/  |     \ \ /   __/  |
+ _/    _\ \__,_| \__| _| |_|   _____/  \___| _|      \_/  \___| _|
+
+${AnsiColor.DEFAULT}
+
+${AnsiColor.BRIGHT_BLACK}:: Service :: ${AnsiColor.BRIGHT_CYAN}${spring.application.name:${APPLICATION_NAME:ws-tracking-pub}} ${AnsiColor.BRIGHT_BLACK}:: ${AnsiColor.BRIGHT_YELLOW}${application.formatted-version:-dev}${AnsiColor.DEFAULT}
+${AnsiColor.BRIGHT_BLACK}:: Spring Boot :: ${AnsiColor.BRIGHT_GREEN}${spring-boot.formatted-version}${AnsiColor.DEFAULT}
+${AnsiColor.BRIGHT_BLACK}:: Profile :: ${AnsiColor.BRIGHT_MAGENTA}${spring.profiles.active:default}${AnsiColor.BRIGHT_BLACK} | Java ${AnsiColor.BRIGHT_MAGENTA}${java.version}${AnsiColor.BRIGHT_BLACK} | Port ${AnsiColor.BRIGHT_MAGENTA}${server.port:8080}${AnsiColor.DEFAULT}

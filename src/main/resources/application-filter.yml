@@ -1,0 +1,5 @@
+info:
+  app:
+    version: @project.version@
+    artifact: @project.artifactId@
+    description: @project.description@
